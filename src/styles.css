@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+  background: #f6f8fa;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.matrix-setup {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 16px;
+}
+
+.matrix-block {
+  background: #f3f6f9;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.matrix-block label {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.matrix-editor,
+.result {
+  margin-top: 12px;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 8px auto;
+}
+
+td {
+  padding: 6px;
+}
+
+input[type="number"] {
+  width: 50px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+button {
+  margin-left: 8px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+  background: #2b8aef;
+  color: white;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #6c757d;
+}
+
+.actions {
+  margin-top: 12px;
+}
